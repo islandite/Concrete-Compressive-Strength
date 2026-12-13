@@ -58,7 +58,7 @@ The program uses MATLAB and the Statistics and Machine Learning Toolbox.
 
 ## Project Files
 
-- MATLAB file: code, analysis, and visualizations
+- `Concrete_Proj.m`: code, analysis, and visualizations
 - `Concrete_Data.xls`: concrete compressive strength dataset
 - `Concrete Compressive Strength Report.pdf`: interpretation and project report
 
