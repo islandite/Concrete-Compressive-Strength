@@ -1,21 +1,21 @@
-#ConcreteProject
+# ConcreteProject
 
-##Project Overview
+## Project Overview
 
 This project analyzes concrete compressive strength data from the UCI Machine Learning Repository using MATLAB. The goal is to examine the relationship between the composition and curing age of concrete and its compressive strength, and compare three machine learning models to determine which can most accurately predict strength.
 
-##Dataset
+## Dataset
 
 The dataset was obtained from the UCI Machine Learning Repository and contains 1,030 concrete samples.
 
 The variables used were cement, blast furnace slag, fly ash, water, superplasticizer, coarse aggregate, fine aggregate, curing age, and compressive strength.
 
-##Tools Used
+## Tools Used
 
 - MATLAB R2026b
 - Statistics and Machine Learning Toolbox
 
-##Analysis
+## Analysis
 
 The dataset was divided using an 80/20 training and testing split, with 824 samples used for training and 206 used for testing.
 
@@ -37,7 +37,7 @@ Seven graphs were created:
 - Residual plot
 - Bar chart of feature importance
 
-##Main Findings
+## Main Findings
 
 Most of the concrete samples had a compressive strength between 20 and 50 MPa, with an average strength of 35.82 MPa.
 
@@ -47,7 +47,7 @@ Curing age, cement content, and water content were found to be the three most in
 
 The model could be useful for preliminary estimates of concrete strength, although the prediction error is still too high to rely on the model alone for final engineering decisions.
 
-##How to Run
+## How to Run
 
 1. Download the project files.
 2. Open the MATLAB file.
@@ -56,17 +56,17 @@ The model could be useful for preliminary estimates of concrete strength, althou
 
 The program uses MATLAB and the Statistics and Machine Learning Toolbox.
 
-##Project Files
+## Project Files
 
 - MATLAB file: code, analysis, and visualizations
 - `Concrete_Data.xls`: concrete compressive strength dataset
 - `Concrete Compressive Strength Report.pdf`: interpretation and project report
 
-##Data Source
+## Data Source
 
 UCI Machine Learning Repository, Concrete Compressive Strength:
 https://doi.org/10.24432/C5PK67
 
-##Author
+## Author
 
 Aydin Z. Arik
